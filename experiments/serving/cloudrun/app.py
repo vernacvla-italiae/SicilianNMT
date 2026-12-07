@@ -19,7 +19,8 @@ tokenizer = AutoTokenizer.from_pretrained(MODEL_DIR)
 
 app = FastAPI(title="Tradutturi Sicilianu")
 app.add_middleware(CORSMiddleware, allow_methods=["POST", "GET"], allow_headers=["*"],
-                   allow_origins=["https://dmeoli.github.io", "http://localhost:8771"])
+                   allow_origins=["https://dmeoli.github.io", "https://vernacula-italiae.github.io",
+                                  "http://localhost:8771"])
 
 
 class Req(BaseModel):
