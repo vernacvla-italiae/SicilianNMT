@@ -47,7 +47,7 @@ _NOTES_RE = re.compile(r"^\s*(noti|notes|note)\s*$", re.IGNORECASE)
 def fetch(url: str, delay: float = 1.0) -> str:
     """GET a page politely (identifies itself, rate-limited by the caller's delay)."""
     req = urllib.request.Request(url, headers={"User-Agent": "SicilianNMT-scraper/1.0 "
-                                               "(+https://github.com/vernacula-italiae/SicilianNMT)"})
+                                               "(+https://github.com/vernacvla-italiae/SicilianNMT)"})
     with urllib.request.urlopen(req, timeout=30) as r:
         html = r.read().decode("utf-8", errors="replace")
     time.sleep(delay)
